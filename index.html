@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<!-- Desenvolvido por Lucas Lopes Pereira  -->
+
+<head>
+    <!-- SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <meta name="description"
+    content="Portfólio de Lucas Lopes, desenvolvedor Full-Stack especializado em interfaces modernas, acessibilidade e performance web.">
+    <meta name="author" content="devlopez7-git">
+
+    <meta name="keywords"
+        content="Lucas Lopes — Desenvolvedor Full-Stack Especialista em HTML, CSS, JavaScript e React, com foco em interfaces responsivas, acessibilidade e programação para web. Experiência em automação com Python, uso de IA generativa, testes com Postman, deploy de aplicações, Cloudflare e otimização de performance web.">
+        <meta name="robots" content="index, follow">
+        
+        <!-- Open Graph estruturado com Instagram -->
+        <meta property="og:title" content="devlopez7-git | portfolio">
+        <meta property="og:description" content="Desenvolvedor Full-Stack especializado em HTML, CSS, JavaScript e React, criando interfaces modernas, responsivas e acessíveis. Experiência em automação com Python, interatividade, visualização de dados e otimização de performance web.">
+        <meta property="og:image" content="https://avatars.githubusercontent.com/u/177440332?v=4">
+        <meta property="og:url" content="https://exemplo.com/pagina">
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="pt_BR">
+
+        
+        <title>Lucas Lopes | Desenvolvedor Full-Stack</title>
+    
+        <!-- Favicon -->
+        <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+        <!-- CSS e fontes externas -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+
+        <!-- CSS interno -->
+        <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+
+<body>
+
+    <!-- Partículas de fundo -->
+    <div id="particles-js"></div>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="https://github.com/devlopez7-git" class="logo-link" target="_blank">
+                    <i class="fas fa-robot"></i>
+
+                    <span class="logo-text">devlopez7-git</span>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a>
+                    </li>
+                    <li><a href="#projects" class="nav-link">Projetos</a></li>
+                    <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Inicial -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="hero-greeting">
+                        <div class="line"></div>
+                        <span>Olá, eu sou</span>
+                    </div>
+
+                    <h1>Lucas <span class="highlight">Lopes</span></h1>
+                    <h2 class="typewriter">Desenvolvedor Full-Stack</h2>
+                    <p>Crio soluções modernas e acessíveis para qualquer dispositivo, garantindo experiência excepcional para cada usuário.</p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Ver Projetos</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Contato</span>
+                        </a>
+                    <div class="hero-social">
+                        <a href="https://github.com/devlopez7-git" target="_blank" class="social-icon" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/devlopez7/" target="_blank" class="social-icon"
+                            title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://cursos.alura.com.br/user/lucaslopez9993" target="_blank" class="social-icon"
+                            title="Alura">
+                            <i class="fas fa-graduation-cap"></i>
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="code-container">
+                        <div class="code-header">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="code-title">developer.js</span>
+                        </div>
+
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">const</span> <span class="code-variable">programador</span> = {
+  <span class="code-property">nome</span>: <span class="code-string">'Lucas Lopes'</span>,
+  <span class="code-property">título</span>: <span class="code-string">'Desenvolvedor Full-Stack'</span>,
+  <span class="code-property">localidade</span>: <span class="code-string">'São Paulo'</span>,
+  <span class="code-property">habilidades</span>: [
+    <span class="code-string">'HTML'</span>, 
+    <span class="code-string">'CSS'</span>, 
+    <span class="code-string">'JavaScript'</span>,
+    <span class="code-string">'Python'</span>,
+    <span class="code-string">'React'</span>
+  ],
+  <span class="code-property">solucionarDesafios</span>: <span class="code-keyword">function</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">'Projetos de qualidade'</span>;
+}
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <a href="#about">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="scroll-text">Scroll</div>
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Quem <span class="highlight">Sou</span></h2>
+            </div>
+
+            <div class="about-content" data-aos="fade-up">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="./images/lucas.jpg" alt="Imagem de Lucas Lopes">
+                        <div class="frame-border"></div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>Programador Full-Stack</h3>
+                    <p>Desenvolvo soluções web combinando tecnologia e design, criando experiências digitais de
+                        qualidade com interfaces interativas, código limpo/reutilizavél e foco no usuário. Este site é
+                        um exemplo do
+                        meu trabalho.</p>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Código Limpo</h4>
+                                <p>Desenvolvimento com foco em legibilidade e manutenção</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Interfaces Responsivas</h4>
+                                <p>Experiências consistentes em todos os dispositivos</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Interatividade</h4>
+                                <p>Especialista em componentes interativos e jogos web</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Visualização de Dados</h4>
+                                <p>Criação de infográficos e dashboards interativos</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Entre em Contato</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+        <div class="shape shape-1"></div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+
+                <h2 class="section-title">Meus <span class="highlight">Projetos</span></h2>
+                <p class="section-description">Uma seleção de trabalhos que demonstram minhas experiências em programação. Projetos como o Jogo da Memória e o Carrossel Interativo estão em fase final de desenvolvimento e serão lançados em breve! Ah, e inclusive este site que você está acessando agora também faz parte do meu próprio portfólio.
+                </p>
+            </div>
+
+            <div class="projects-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="interactive">Interativos</button>
+                <button class="filter-btn" data-filter="games">Jogos</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+            </div>
+
+            <div class="projects-grid" data-aos="fade-up">
+                <!-- Projeto 1: Carrossel Interativo -->
+                <div class="project-card" data-category="interactive">
+                    <div class="project-image">
+                        <img src="./images/carossel.png" alt="Carrossel Interativo">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a target="_blank" href="https://devlopez7-carrossel.pages.dev/" class="project-link"
+                                    title="Ver Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a target="_blank" href="https://github.com/devlopez7-git/carrossel?tab=readme-ov-file"
+                                    class="project-link" title="Ver Código">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>CSS3</span>
+                            <span>Animações</span>
+                        </div>
+                        <h3>Carrossel Interativo</h3>
+                        <p>Componente de carrossel personalizado com transições suaves, navegação por toque e recursos
+                            de acessibilidade.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-details">Ver detalhes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 2: Infográfico Interativo -->
+                <div class="project-card" data-category="interactive">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Infográfico Dinâmico">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Em Breve">
+                                    <i class="fas fa-clock"></i>
+                                </a>
+                                <a href="https://github.com/devlopez7-git" class="project-link" title="Ver Código">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>D3.js</span>
+                            <span>SVG</span>
+                            <span>Visualização</span>
+                        </div>
+                        <h3>Infográfico Interativo</h3>
+                        <p>Visualização de dados interativa que transforma informações complexas em representações
+                            visuais intuitivas. Em fase final de desenvolvimento, será lançado em breve!</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-details">Em Breve <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3: Jogo Quiz -->
+                <div class="project-card" data-category="games">
+                    <div class="project-image">
+                        <img src="./images/quiz.png" alt="Jogo Quiz">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Ver Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/devlopez7-git" class="project-link" title="Ver Código">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                        <h3>Jogo Quiz Interativo</h3>
+                        <p>Quiz educativo com sistema de pontuação, temporizador e feedback imediato para respostas.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-details">Ver detalhes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 4: Jogo da Memória -->
+                <div class="project-card" data-category="games">
+                    <div class="project-image">
+                        <img src="./images/jogo-da-memoria.png" alt="Jogo da Memória">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Ver Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/devlopez7-git" class="project-link" title="Ver Código">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>CSS Animations</span>
+                            <span>Game Logic</span>
+                        </div>
+                        <h3>Jogo da Memória</h3>
+                        <p>Jogo clássico de memória com animações suaves, diferentes níveis de dificuldade e tema
+                            personalizável.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-details">Ver detalhes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 5: Calculadora Interativa -->
+                <div class="project-card" data-category="interactive">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Calculadora Interativa">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Em Breve">
+                                    <i class="fas fa-clock"></i>
+                                </a>
+                                <a href="https://github.com/devlopez7-git" class="project-link" title="Ver Código">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <h3>Calculadora Interativa</h3>
+                        <p>Calculadora web responsiva desenvolvida com HTML, CSS e JavaScript, capaz de realizar
+                            operações matemáticas básicas entre dois números, com validação de entradas e tratamento de
+                            erros. Em fase final de desenvolvimento, será lançado em breve!</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-details">Em Breve <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 6: Landing Page -->
+                <div class="project-card" data-category="ui">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Landing Page">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Em Breve">
+                                    <i class="fas fa-clock"></i>
+                                </a>
+                                <a href="https://github.com/devlopez7-git" class="project-link" title="Ver Código">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>UI Design</span>
+                        </div>
+                        <h3>Landing Page</h3>
+                        <p>Landing page moderna com foco em conversão, utilizando práticas de design responsivo, paleta
+                            de cores atrativa e hierarquia visual eficiente. Projeto em desenvolvimento, lançamento em
+                            breve.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-details">Em Breve <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        </div>
+
+        <div class="projects-more" data-aos="fade-up">
+            <a href="https://github.com/devlopez7-git" target="_blank" class="btn btn-primary">
+                <span>Ver Mais no GitHub</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        </div>
+        <div class="shape shape-2"></div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+
+                <h2 class="section-title">Minhas <span class="highlight">Habilidades</span></h2>
+                <p class="section-description">Tecnologias e ferramentas que utilizo para criar experiências digitais de
+                    alta qualidade.</p>
+            </div>
+
+            <div class="skills-container" data-aos="fade-up">
+                <div class="skills-category">
+                    <h3><i class="fas fa-code"></i> Desenvolvimento Full-Stack</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <h4>HTML5</h4>
+                            <p>Estruturação semântica, acessibilidade e SEO</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <h4>CSS3</h4>
+                            <p>Layouts responsivos, animações e transições</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <h4>JavaScript</h4>
+                            <p>ES6+, manipulação DOM, eventos e assincronismo</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <h4>React</h4>
+                            <p>Componentes, hooks, context API e Redux</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3><i class="fas fa-paint-brush"></i> Design & Ferramentas</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-sass"></i>
+                            </div>
+                            <h4>Sass/SCSS</h4>
+                            <p>Pré-processadores CSS, mixins e variáveis</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-figma"></i>
+                            </div>
+                            <h4>Figma</h4>
+                            <p>Prototipagem, design systems e colaboração</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Design Responsivo</h4>
+                            <p>Mobile-first, media queries e layouts adaptáveis</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-universal-access"></i>
+                            </div>
+                            <h4>Acessibilidade</h4>
+                            <p>WCAG, ARIA e testes de usabilidade</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3><i class="fas fa-gamepad"></i> Interatividade & Animação</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h4>D3.js</h4>
+                            <p>Visualização de dados e infográficos interativos</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <h4>GSAP</h4>
+                            <p>Animações avançadas e timeline de animação</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h4>Game Development</h4>
+                            <p>Lógica de jogos, interações e mecânicas</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-vector-square"></i>
+                            </div>
+                            <h4>SVG Animation</h4>
+                            <p>Animação de vetores e gráficos interativos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-quote" data-aos="fade-up">
+                <blockquote>
+                    <p>"O verdadeiro desafio do Full-Stack não é apenas fazer algo funcionar, mas criar uma experiência
+                        que encante o usuário."</p>
+                </blockquote>
+            </div>
+        </div>
+        <div class="shape shape-3"></div>
+    </section>
+
+    <!-- Formação -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+
+                <h2 class="section-title">Minha <span class="highlight">Trajetória</span></h2>
+                <p class="section-description">Aprendizado contínuo para acompanhar as tendências e tecnologias mais
+                    recentes.</p>
+            </div>
+
+            <div class="education-container" data-aos="fade-up">
+                <div class="education-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2023</div>
+                            <div class="timeline-card">
+                                <h3>Formação React com JavaScript</h3>
+                                <p class="timeline-institution">Alura</p>
+                                <p>Desenvolvimento de aplicações web modernas com React, incluindo hooks, context API e
+                                    integração com APIs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2023</div>
+                            <div class="timeline-card">
+                                <h3>Formação Full-Stack</h3>
+                                <p class="timeline-institution">Alura</p>
+                                <p>Desenvolvimento web com HTML5, CSS3 e JavaScript, incluindo técnicas avançadas de
+                                    layout e animações.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2022</div>
+                            <div class="timeline-card">
+                                <h3>Formação UX & Design</h3>
+                                <p class="timeline-institution">Alura</p>
+                                <p>Princípios de design de interface, experiência do usuário, prototipagem e testes de
+                                    usabilidade.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2021</div>
+                            <div class="timeline-card">
+                                <h3>Formação JavaScript para Full-Stack</h3>
+                                <p class="timeline-institution">Alura</p>
+                                <p>JavaScript avançado, manipulação do DOM, requisições assíncronas e padrões de
+                                    projeto.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-profile" data-aos="fade-up">
+                    <div class="profile-card">
+                        <div class="profile-header">
+                            <img src="https://www.alura.com.br/assets/img/alura-logo.1647533643.svg" alt="Alura Logo"
+                                class="profile-logo">
+                            <h3>Meu Perfil na Alura</h3>
+                        </div>
+                        <p>Confira todos os meus cursos, formações e certificados na plataforma Alura.</p>
+                        <a href="https://cursos.alura.com.br/user/lucaslopez9993" target="_blank"
+                            class="btn btn-primary">
+                            <span>Ver Perfil Completo</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="shape shape-4"></div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+
+                <h2 class="section-title">Vamos <span class="highlight">Conversar</span></h2>
+                <p class="section-description">Estou disponível para novos projetos e colaborações. Entre em contato!
+                </p>
+            </div>
+
+            <div class="contact-container" data-aos="fade-up">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>lucas.lopez@email.com</p>
+                        <a href="mailto:lucas.lopez@email.com" class="contact-link">Enviar email</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Localização</h3>
+                        <p>São Paulo, Brasil</p>
+                    </div>
+
+                    <div class="contact-social">
+                        <h3>Redes Sociais</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/devlopez7-git" target="_blank" class="social-link"
+                                title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/devlopez7/" target="_blank" class="social-link"
+                                title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://cursos.alura.com.br/user/lucaslopez9993" target="_blank"
+                                class="social-link" title="Alura">
+                                <i class="fas fa-graduation-cap"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nome</label>
+                            <div class="input-group">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <div class="input-group">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Assunto</label>
+                            <div class="input-group">
+                                <i class="fas fa-align-left"></i>
+                                <input type="text" id="subject" name="subject" placeholder="Assunto da mensagem"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <div class="input-group">
+                                <i class="fas fa-comment-alt"></i>
+                                <textarea id="message" name="message" placeholder="Sua mensagem" required></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Enviar Mensagem</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="shape shape-5"></div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-link">
+                        <i class="fas fa-microchip"></i>
+                        <span class="logo-text">Lucas Lopes</span>
+                    </div>
+                    <p>Desenvolvedor Full-Stack</p>
+                </div>
+
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Links Rápidos</h3>
+                        <ul>
+                            <li><a href="#home">Início</a></li>
+                            <li><a href="#about">Sobre</a></li>
+                            <li><a href="#projects">Projetos</a></li>
+                            <li><a href="#skills">Habilidades</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Redes Sociais</h3>
+                        <ul>
+                            <li><a href="https://github.com/devlopez7-git" target="_blank">GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/devlopez7/" target="_blank">LinkedIn</a></li>
+                            <li><a href="https://cursos.alura.com.br/user/lucaslopez9993" target="_blank">Alura</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> Lucas Lopes. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fas fa-heart"></i> e muito <i class="fas fa-coffee"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão de voltar ao topo -->
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts externos -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js">   
+    </script>
+
+    <!-- Scripts internos -->
+    <script type="module" src="scripts/setupBackToTop.js"></script>
+    <script type="module" src="scripts/setupContactForm.js"></script>
+    <script type="module" src="scripts/setupMobileMenu.js"></script>
+    <script type="module" src="scripts/setupNavScroll.js"></script>
+    <script type="module" src="scripts/setupParticles.js"></script>
+    <script type="module" src="scripts/setupProjectFilter.js"></script>
+    <script type="module" src="scripts/setupTypewriter.js"></script>
+    <script type="module" src="scripts/updateFooterYear.js"></script>
+
+
+</body>
+
+</html>

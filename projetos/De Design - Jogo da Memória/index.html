@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Jogo da Memória: Um jogo educativo e divertido desenvolvido com HTML, CSS e JavaScript.">
+        <meta name="author" content="devlopez7-git">
+        <meta name="keywords"
+            content="jogo da memória, jogo educativo, HTML, CSS, JavaScript">
+        <meta property="og:title" content="Projeto Jogo da Memória">
+        <meta property="og:description"
+            content="Um jogo educativo e divertido desenvolvido com HTML, CSS e JavaScript">
+        <meta property="og:image" content="icone-guia.svg">
+        <meta property="og:url" content="#">
+        <meta property="og:type" content="website">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+
+        <!-- Referência ao favicon (ícone do site) -->
+        <link rel="icon" href="icone-guia.svg" type="image/svg+xml">
+
+        <title>Jogo da Memória</title>
+        <style>
+        body {
+            font-family: "Fredoka", sans-serif;
+            ;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f5f9e9, #e8f4d9);
+            color: #2d3e50;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #4caf50;
+        }
+
+        h1 span {
+            color: #f0a830;
+        }
+
+        .project-sections {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .section-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .section-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #2d3e50;
+        }
+
+        .section-card p {
+            margin-bottom: 1.5rem;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #4caf50;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #3d8b40;
+        }
+
+        .btn-secondary {
+            background-color: #f0a830;
+        }
+
+        .btn-secondary:hover {
+            background-color: #d89728;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 1rem;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .project-sections {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <header>
+                <h1>Projeto <span>Jogo da Memória</span></h1>
+                <p>Um jogo educativo e divertido desenvolvido com HTML, CSS e
+                    JavaScript</p>
+            </header>
+
+            <div class="project-sections">
+                <div class="section-card">
+                    <div class="section-icon">🎮</div>
+                    <h2>Jogar o Jogo</h2>
+                    <p>Experimente o jogo da memória com três níveis de
+                        dificuldade, temas variados e sistema de pontuação.
+                    </p>
+                    <a href="game/index.html" class="btn" target="_blank">Jogar
+                        Agora</a>
+                </div>
+
+                <div class="section-card">
+                    <div class="section-icon">📚</div>
+                    <h2>Apresentação</h2>
+                    <p>Explore a apresentação completa do projeto, incluindo
+                        recursos principais, destaques técnicos e
+                        mecânicas de jogo.</p>
+                    <a href="./presentation/index.html"
+                        class="btn btn-secondary" target="_blank">Ver
+                        Apresentação</a>
+                </div>
+            </div>
+
+            <footer>
+                <p>&copy;2025, devlopez7-git.</p>
+            </footer>
+        </div>
+    </body>
+
+</html>

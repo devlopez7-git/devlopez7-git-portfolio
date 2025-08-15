@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Jogo da Memória: Um jogo educativo e divertido desenvolvido com HTML, CSS e JavaScript.">
+    <meta name="author" content="Design Editorial">
+    <meta name="keywords" content="jogo da memória, jogo educativo, HTML, CSS, JavaScript">
+    <meta property="og:title" content="Projeto Jogo da Memória">
+    <meta property="og:description" content="Um jogo educativo e divertido desenvolvido com HTML, CSS e JavaScript">
+    <meta property="og:image" content="icone-guia.svg">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Referência ao favicon (ícone do site) -->
+    <link rel="icon" href="../icone-guia.svg" type="image/svg+xml">
+
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <!-- Tela inicial -->
+    <section id="start-screen" class="screen active">
+        <div class="container">
+            <h1 class="game-title">Jogo da Memória</h1>
+            <div class="character">
+                <img class="apresentacao-imagem" src="./images/estrela.jpg" alt="Foguete">
+            </div>
+            <p class="game-description">Encontre todos os pares de cartas e teste sua memória!</p>
+            <button id="start-game" class="btn btn-primary">Começar a Jogar</button>
+            <button id="open-settings" class="btn btn-secondary">Configurações</button>
+        </div>
+    </section>
+
+    <!-- Tela de jogo -->
+    <section id="game-screen" class="screen" data-level="">
+        <div class="game-header">
+            <div class="game-info">
+                <div class="level-info">
+                    <span class="level-label">Nível:</span>
+                    <span id="current-level">1</span>
+                </div>
+                <div class="score-info">
+                    <span class="score-label">Pontos:</span>
+                    <span id="score">0</span>
+                </div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-label">
+                    <span>Pares:</span>
+                    <span id="pairs-found">0</span>/<span id="total-pairs">6</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+            </div>
+            <div class="timer-container">
+                <div class="timer-icon">⏱️</div>
+                <div id="timer" class="timer">01:00</div>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="restart-game" class="btn btn-secondary">Recomeçar</button>
+            <button id="back-to-menu" class="btn btn-outline">Menu</button>
+        </div>
+        <div id="game-board" class="game-board"></div>
+    </section>
+
+    <!-- Tela de resultado -->
+    <section id="result-screen" class="screen">
+        <div class="container result-container">
+            <div class="result-header">
+                <h2 id="result-title">Parabéns!</h2>
+                <div class="stars-container">
+                    <div class="star">⭐</div>
+                    <div class="star">⭐</div>
+                    <div class="star">⭐</div>
+                </div>
+            </div>
+
+            <div class="result-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tempo:</span>
+                        <span id="final-time" class="stat-value">00:45</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🔄</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tentativas:</span>
+                        <span id="final-moves" class="stat-value">12</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-info">
+                        <span class="stat-label">Pontuação:</span>
+                        <span id="final-score" class="stat-value">850</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-message" id="result-message">
+                Você completou o nível! Continue assim!
+            </div>
+
+            <div class="result-buttons">
+                <button id="next-level" class="btn btn-primary">Próximo Nível</button>
+                <button id="replay-level" class="btn btn-secondary">Jogar Novamente</button>
+                <button id="result-menu" class="btn btn-outline">Menu Principal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tela de configurações -->
+    <div id="settings-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Configurações</h2>
+                <button id="close-settings" class="close-btn">×</button>
+            </div>
+
+            <div class="settings-container">
+                <div class="setting-group">
+                    <h3>Cor das Cartas</h3>
+                    <div class="color-options">
+                        <div class="color-option selected" data-color="green"
+                            style="background-color: var(--cor-fundo-opcao)"></div>
+                        <div class="color-option" data-color="blue"
+                            style="background-color: var(--cor-fundo-opcao-blue)"></div>
+                        <div class="color-option" data-color="purple"
+                            style="background-color: var(--cor-fundo-opcao-purple)"></div>
+                        <div class="color-option" data-color="orange" style="background-color: var(--cor-destaque)">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setting-group">
+                    <h3>Feedback</h3>
+                    <label class="switch-container">
+                        <span>Efeitos Sonoros</span>
+                        <div class="switch">
+                            <input type="checkbox" id="sound-effects" checked>
+                            <span class="slider"></span>
+                        </div>
+                    </label>
+                    <label class="switch-container">
+                        <span>Vibração</span>
+                        <div class="switch">
+                            <input type="checkbox" id="vibration-effects" checked>
+                            <span class="slider"></span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button id="save-settings" class="btn btn-primary">Salvar</button>
+                <button id="reset-settings" class="btn btn-outline">Restaurar Sessão</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/game.js"></script>
+</body>
+
+</html>

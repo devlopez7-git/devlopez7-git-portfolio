@@ -1,0 +1,1124 @@
+:root {
+  --primary: #d99f00;
+  --primary-dark: #b67a0f;
+  --secondary: #00a3cc;
+  --accent: #28b8cc;
+  --dark: #0a0a0a;
+  --dark-light: #262626;
+  --white: #ffffff;
+  --gray-50: #f9fbfc;
+  --gray-100: #ecefff;
+  --gray-200: #d6deff;
+  --gray-300: #b3c6d9;
+  --gray-400: #879cd9;
+  --gray-500: #546fd9;
+  --gray-600: #4156a6;
+  --gray-700: #2b3f73;
+  --gray-800: #1a2452;
+  --gray-900: #111529;
+  --radius: 1rem;
+  --transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1.0);
+
+  /* Cores infantis adicionais */
+  --yellow: #FFD600;
+  --pink: #FF61A6;
+  --purple: #A177FF;
+  --green: #4CD964;
+  --orange: #FF9500;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Comic Neue', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--white);
+  color: var(--dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(217, 159, 0, 0.05) 0%, transparent 20%),
+    radial-gradient(circle at 90% 30%, rgba(0, 163, 204, 0.05) 0%, transparent 20%),
+    radial-gradient(circle at 50% 70%, rgba(40, 184, 204, 0.05) 0%, transparent 20%);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+}
+
+/* Decorações */
+.decoration-container {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.decoration {
+  position: absolute;
+  opacity: 0.2;
+  animation: float 6s ease-in-out infinite;
+}
+
+.decoration.star {
+  width: 30px;
+  height: 30px;
+  background: var(--primary);
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  animation-delay: 0s;
+}
+
+.decoration.circle {
+  width: 25px;
+  height: 25px;
+  background: var(--secondary);
+  border-radius: 50%;
+  animation-delay: 1s;
+}
+
+.decoration.triangle {
+  width: 30px;
+  height: 30px;
+  background: var(--accent);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  animation-delay: 2s;
+}
+
+.decoration.square {
+  width: 25px;
+  height: 25px;
+  background: var(--pink);
+  border-radius: 8px;
+  transform: rotate(45deg);
+  animation-delay: 3s;
+}
+
+.decoration.zigzag {
+  width: 40px;
+  height: 20px;
+  background: var(--purple);
+  clip-path: polygon(0% 0%, 25% 100%, 50% 0%, 75% 100%, 100% 0%);
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: var(--white);
+  padding: 3rem 0 4rem;
+  text-align: center;
+  position: relative;
+  border-bottom-left-radius: 50% 20%;
+  border-bottom-right-radius: 50% 20%;
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.cloud-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+}
+
+.cloud::before,
+.cloud::after {
+  content: '';
+  position: absolute;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+}
+
+.cloud-1 {
+  width: 100px;
+  height: 40px;
+  top: 20%;
+  left: 10%;
+  animation: cloud-move 30s linear infinite;
+}
+
+.cloud-1::before {
+  width: 60px;
+  height: 60px;
+  top: -30px;
+  left: 15px;
+}
+
+.cloud-1::after {
+  width: 50px;
+  height: 50px;
+  top: -25px;
+  left: 45px;
+}
+
+.cloud-2 {
+  width: 120px;
+  height: 50px;
+  top: 30%;
+  right: 15%;
+  animation: cloud-move 25s linear infinite reverse;
+}
+
+.cloud-2::before {
+  width: 70px;
+  height: 70px;
+  top: -35px;
+  left: 20px;
+}
+
+.cloud-2::after {
+  width: 60px;
+  height: 60px;
+  top: -30px;
+  left: 55px;
+}
+
+.cloud-3 {
+  width: 80px;
+  height: 35px;
+  top: 15%;
+  left: 60%;
+  animation: cloud-move 35s linear infinite;
+}
+
+.cloud-3::before {
+  width: 50px;
+  height: 50px;
+  top: -25px;
+  left: 10px;
+}
+
+.cloud-3::after {
+  width: 40px;
+  height: 40px;
+  top: -20px;
+  left: 35px;
+}
+
+@keyframes cloud-move {
+  0% {
+    transform: translateX(-100px);
+  }
+
+  100% {
+    transform: translateX(calc(100vw + 100px));
+  }
+}
+
+header h1 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.1);
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.rainbow {
+  height: 10px;
+  width: 80%;
+  margin: 0 auto;
+  background: linear-gradient(to right,
+      var(--pink),
+      var(--orange),
+      var(--yellow),
+      var(--green),
+      var(--secondary),
+      var(--purple));
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+main {
+  padding: 2rem 0;
+}
+
+/* Carousel Styles */
+.carousel-container {
+  position: relative;
+  margin: 2rem 0 4rem;
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-track {
+  display: flex;
+  transition: var(--transition);
+}
+
+.carousel-slide {
+  min-width: 100%;
+  flex: 1 0 100%;
+}
+
+.carousel-controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 1rem;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.carousel-control {
+  background-color: var(--white);
+  color: var(--primary);
+  border: none;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+  pointer-events: auto;
+  border: 3px solid var(--primary);
+}
+
+.carousel-control:hover {
+  background-color: var(--primary);
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.indicator {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background-color: var(--gray-300);
+  cursor: pointer;
+  transition: var(--transition);
+  border: 2px solid var(--primary);
+}
+
+.indicator.active {
+  background-color: var(--primary);
+  transform: scale(1.3);
+}
+
+/* Game Card Styles */
+.game-card {
+  display: flex;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border: 5px solid var(--primary);
+}
+
+.game-image {
+  flex: 1;
+  min-height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.game-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.game-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: var(--secondary);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-weight: bold;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: rotate(5deg);
+  z-index: 1;
+}
+
+.game-info {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white);
+  position: relative;
+}
+
+.game-info::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(217, 159, 0, 0.05) 0%, transparent 20%),
+    radial-gradient(circle at 90% 30%, rgba(0, 163, 204, 0.05) 0%, transparent 20%);
+  pointer-events: none;
+}
+
+.game-info h2 {
+  font-family: 'Baloo 2', cursive;
+  color: var(--primary);
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.05);
+}
+
+.game-info h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 4rem;
+  height: 5px;
+  background-color: var(--accent);
+  border-radius: 5px;
+}
+
+.game-info p {
+  margin-bottom: 1.5rem;
+  color: var(--dark-light);
+  flex-grow: 1;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.game-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.feature {
+  background-color: var(--gray-100);
+  color: var(--gray-700);
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: var(--transition);
+}
+
+.feature:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.feature i {
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.btn-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background-color: var(--secondary);
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: var(--transition);
+  align-self: flex-start;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-play::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: 0.5s;
+}
+
+.btn-play:hover {
+  background-color: var(--accent);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.btn-play:hover::before {
+  left: 100%;
+}
+
+.btn-play:active {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.1);
+}
+
+.btn-play i {
+  font-size: 1.3rem;
+}
+
+/* About Section */
+.about-section {
+  background-color: var(--gray-50);
+  padding: 3rem;
+  border-radius: var(--radius);
+  margin-top: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  position: relative;
+  border: 5px dashed var(--accent);
+  overflow: hidden;
+}
+
+.balloon-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.balloon {
+  position: absolute;
+  width: 30px;
+  height: 40px;
+  border-radius: 50%;
+  animation: balloon-float 10s ease-in-out infinite;
+}
+
+.balloon::before {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 12px;
+  background-color: inherit;
+  clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
+}
+
+.balloon::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 30px;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.balloon-1 {
+  top: 20px;
+  right: 80px;
+  background-color: var(--pink);
+  animation-delay: 0s;
+}
+
+.balloon-2 {
+  top: 40px;
+  right: 40px;
+  background-color: var(--yellow);
+  animation-delay: 2s;
+}
+
+.balloon-3 {
+  top: 30px;
+  right: 120px;
+  background-color: var(--green);
+  animation-delay: 4s;
+}
+
+@keyframes balloon-float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+
+
+@keyframes character-bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+}
+
+.about-section h2 {
+  font-family: 'Baloo 2', cursive;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+  text-align: center;
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.05);
+}
+
+.about-section p {
+  margin-bottom: 1rem;
+  color: var(--dark-light);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 80%;
+}
+
+.about-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-wave {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: var(--white);
+  clip-path: polygon(0% 0%,
+      5% 100%,
+      10% 0%,
+      15% 100%,
+      20% 0%,
+      25% 100%,
+      30% 0%,
+      35% 100%,
+      40% 0%,
+      45% 100%,
+      50% 0%,
+      55% 100%,
+      60% 0%,
+      65% 100%,
+      70% 0%,
+      75% 100%,
+      80% 0%,
+      85% 100%,
+      90% 0%,
+      95% 100%,
+      100% 0%);
+}
+
+footer p {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Melhorias de Responsividade */
+
+/* Tablets e dispositivos médios */
+@media (max-width: 992px) {
+  .game-card {
+    flex-direction: column;
+  }
+
+  .game-image {
+    min-height: 250px;
+  }
+
+  .about-section p {
+    max-width: 100%;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  /* Reduzir tamanho das decorações */
+  .decoration {
+    transform: scale(0.8);
+  }
+
+  /* Ajustar posição dos balões */
+  .balloon-1 {
+    right: 40px;
+  }
+
+  .balloon-3 {
+    right: 80px;
+  }
+}
+
+/* Dispositivos pequenos */
+@media (max-width: 768px) {
+  header {
+    padding: 2rem 0 3rem;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  .rainbow {
+    width: 90%;
+  }
+
+  .game-info h2 {
+    font-size: 1.8rem;
+  }
+
+  .game-info p {
+    font-size: 1rem;
+  }
+
+  .about-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .about-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+
+  .carousel-control {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  /* Esconder algumas decorações em telas pequenas */
+  .decoration.zigzag,
+  .decoration.square {
+    display: none;
+  }
+
+  /* Ajustar tamanho do personagem */
+  .character-container {
+    width: 80px;
+    height: 80px;
+    left: 15px;
+  }
+
+  /* Reduzir espaçamento geral */
+  main {
+    padding: 1rem 0;
+  }
+
+  .carousel-container {
+    margin: 1rem 0 2rem;
+  }
+}
+
+/* Smartphones */
+@media (max-width: 576px) {
+
+  /* Ajustes de header */
+  header {
+    padding: 1.5rem 0 2.5rem;
+    border-bottom-left-radius: 30% 10%;
+    border-bottom-right-radius: 30% 10%;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .rainbow {
+    width: 95%;
+    height: 8px;
+  }
+
+  /* Ajustes de carrossel */
+  .carousel-control {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1rem;
+    border-width: 2px;
+  }
+
+  .carousel-controls {
+    padding: 0 0.5rem;
+  }
+
+  .indicator {
+    width: 0.8rem;
+    height: 0.8rem;
+  }
+
+  /* Ajustes de cartão de jogo */
+  .game-card {
+    border-width: 3px;
+  }
+
+  .game-image {
+    min-height: 180px;
+  }
+
+  .game-badge {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.8rem;
+    top: 0.5rem;
+    right: 0.5rem;
+  }
+
+  .game-info {
+    padding: 1.2rem;
+  }
+
+  .game-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .game-info h2::after {
+    width: 3rem;
+    height: 4px;
+  }
+
+  .game-info p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+  }
+
+  .feature {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.8rem;
+    gap: 0.3rem;
+  }
+
+  .feature i {
+    font-size: 0.9rem;
+  }
+
+  .btn-play {
+    width: 100%;
+    justify-content: center;
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 0.8rem;
+  }
+
+  /* Ajustes da seção sobre */
+  .about-section {
+    padding: 1.5rem 1rem;
+    border-width: 3px;
+    margin-top: 2rem;
+  }
+
+  .about-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .about-section p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  /* Esconder mais decorações */
+  .balloon-3,
+  .decoration.star,
+  .decoration.circle,
+  .decoration.triangle {
+    display: none;
+  }
+
+  .balloon-1,
+  .balloon-2 {
+    transform: scale(0.7);
+  }
+
+  /* Ajustar tamanho do personagem */
+  .character-container {
+    width: 60px;
+    height: 60px;
+    left: 10px;
+    bottom: -10px;
+  }
+
+  /* Ajustes de footer */
+  footer {
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+
+  .footer-wave {
+    height: 15px;
+    top: -15px;
+  }
+}
+
+/* Smartphones muito pequenos */
+@media (max-width: 375px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 0.85rem;
+  }
+
+  .game-info h2 {
+    font-size: 1.3rem;
+  }
+
+  .game-info p {
+    font-size: 0.9rem;
+  }
+
+  .btn-play {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .game-features {
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .feature {
+    padding: 0.25rem 0.6rem;
+    font-size: 0.75rem;
+  }
+
+  /* Ajustar controles do carrossel */
+  .carousel-control {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
+
+  /* Esconder mais elementos decorativos */
+  .balloon-container,
+  .character-container {
+    display: none;
+  }
+
+  /* Ajustar espaçamento */
+  .container {
+    padding: 0 15px;
+  }
+
+  .about-section {
+    padding: 1.2rem 0.8rem;
+  }
+}
+
+/* Orientação paisagem em dispositivos móveis */
+@media (max-height: 500px) and (orientation: landscape) {
+  header {
+    padding: 1rem 0 2rem;
+  }
+
+  .game-card {
+    flex-direction: row;
+  }
+
+  .game-image {
+    min-height: 200px;
+    flex: 0.8;
+  }
+
+  .game-info {
+    flex: 1.2;
+  }
+
+  /* Ajustar tamanho dos elementos para caber melhor */
+  .game-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .game-info p {
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .game-features {
+    margin-bottom: 0.8rem;
+  }
+
+  /* Esconder alguns elementos decorativos */
+  .balloon-container,
+  .character-container {
+    display: none;
+  }
+
+  /* Reduzir espaçamento vertical */
+  .about-section {
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .carousel-container {
+    margin: 1rem 0;
+  }
+
+  /* Ajustar botões para melhor acesso em modo paisagem */
+  .btn-play {
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Suporte para telas de alta resolução */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  header h1 {
+    font-size: 3.5rem;
+  }
+
+  .subtitle {
+    font-size: 1.5rem;
+  }
+
+  .game-info h2 {
+    font-size: 2.5rem;
+  }
+
+  .game-info p {
+    font-size: 1.2rem;
+  }
+
+  .btn-play {
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+  }
+}
+
+/* Melhorias de acessibilidade para toque */
+@media (hover: none) {
+  .btn-play {
+    padding: 1rem 1.8rem;
+    /* Botões maiores para toque */
+  }
+
+  .carousel-control {
+    opacity: 0.9;
+    /* Sempre visível em dispositivos touch */
+  }
+
+  .feature {
+    padding: 0.6rem 1rem;
+    /* Área de toque maior */
+  }
+
+  .indicator {
+    width: 1.2rem;
+    /* Indicadores maiores para toque */
+    height: 1.2rem;
+    margin: 0 0.3rem;
+  }
+}
+
+/* Melhorias para dispositivos com tela pequena e alta densidade de pixels */
+@media (max-width: 576px) and (min-resolution: 192dpi) {
+  .game-badge {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.9rem;
+  }
+
+  .feature i {
+    margin-right: 0.3rem;
+  }
+}

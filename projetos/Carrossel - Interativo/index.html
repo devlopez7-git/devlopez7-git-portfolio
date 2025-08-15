@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrossel Moderno</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <section class="carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experiências Imersivas</h2>
+                <p class="section-description">
+                    Explore uma seleção refinada de experiências visuais que elevam a interação digital por meio de
+                    design responsivo, fluidez de navegação e clareza comunicativa.
+                </p>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-track">
+
+                        <div class="carousel-slide active">
+                            <div class="slide-content">
+                                <div class="slide-image-container">
+                                    <img src="https://images.unsplash.com/photo-1682687982501-1e58ab814714?q=80&w=1470&auto=format&fit=crop"
+                                        alt="Arquitetura moderna com linhas geométricas" class="slide-image" />
+                                </div>
+                                <div class="slide-info">
+                                    <h3>Design Arquitetônico</h3>
+                                    <p>
+                                        Linhas e formas estruturais que traduzem conceitos estéticos em ambientes
+                                        funcionais e visualmente marcantes.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-slide">
+                            <div class="slide-content">
+                                <div class="slide-image-container">
+                                    <img src="https://images.unsplash.com/photo-1682695796954-bad0d0f59ff1?q=80&w=1470&auto=format&fit=crop"
+                                        alt="Tecnologia e inovação em ambiente futurista" class="slide-image" />
+                                </div>
+                                <div class="slide-info">
+                                    <h3>Inovação Tecnológica</h3>
+                                    <p>
+                                        Soluções digitais que expandem os limites da interatividade e impulsionam a
+                                        experiência do usuário.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-slide">
+                            <div class="slide-content">
+                                <div class="slide-image-container">
+                                    <img src="https://images.unsplash.com/photo-1682687220063-4742bd7fd538?q=80&w=1470&auto=format&fit=crop"
+                                        alt="Experiência imersiva com realidade aumentada" class="slide-image" />
+                                </div>
+                                <div class="slide-info">
+                                    <h3>Imersão Digital</h3>
+                                    <p>
+                                        Ambientes híbridos que fundem real e virtual, oferecendo experiências marcantes
+                                        em múltiplas plataformas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="carousel-indicators">
+                        <button class="indicator active" data-index="0" aria-label="Ir para slide 1"></button>
+                        <button class="indicator" data-index="1" aria-label="Ir para slide 2"></button>
+                        <button class="indicator" data-index="2" aria-label="Ir para slide 3"></button>
+                    </div>
+
+                    <button class="carousel-button prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+
+                    <button class="carousel-button next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+
+                    <div class="carousel-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

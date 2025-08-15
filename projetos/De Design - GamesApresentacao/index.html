@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos Educativos Divertidos</title>
+    <link rel="icon" href="assets/design-icon.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Comic+Neue:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="decoration-container">
+        <div class="decoration star" style="top: 15%; left: 5%"></div>
+        <div class="decoration circle" style="top: 80%; left: 8%"></div>
+        <div class="decoration triangle" style="top: 25%; right: 7%"></div>
+        <div class="decoration square" style="top: 75%; right: 10%"></div>
+        <div class="decoration zigzag" style="top: 50%; left: 15%"></div>
+        <div class="decoration star" style="bottom: 20%; right: 15%"></div>
+    </div>
+
+    <header>
+        <div class="cloud-container">
+            <div class="cloud cloud-1"></div>
+            <div class="cloud cloud-2"></div>
+            <div class="cloud cloud-3"></div>
+        </div>
+        <div class="container">
+            <h1>Jogos Educativos Divertidos</h1>
+            <p class="subtitle">Aprenda brincando com nossa coleção de atividades super legais!</p>
+            <div class="rainbow"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="carousel-container">
+            <div class="carousel-controls">
+                <button id="prev-btn" class="carousel-control"><i class="fas fa-chevron-left"></i></button>
+                <button id="next-btn" class="carousel-control"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="carousel">
+                <div class="carousel-track" id="carousel-track">
+                    <!-- Jogo da Força -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/jogo-forca.png" alt="Jogo da Força">
+                                <div class="game-badge">Vocabulário</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Jogo da Forca</h2>
+                                <p>Adivinhe a palavra secreta antes que o bonequinho seja desenhado! Um jogo super
+                                    divertido para testar seu conhecimento de palavras.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-brain"></i> Vocabulário</span>
+                                    <span class="feature"><i class="fas fa-lightbulb"></i> Raciocínio</span>
+                                    <span class="feature"><i class="fas fa-spell-check"></i> Ortografia</span>
+                                </div>
+                                <a href="./exemplos/forca/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Caça-palavras -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/caca-palavras.png" alt="Caça-palavras">
+                                <div class="game-badge">Atenção</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Caça-palavras</h2>
+                                <p>Encontre todas as palavras escondidas no meio das letras! Um desafio divertido que
+                                    vai testar sua atenção e habilidade de observação.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-search"></i> Atenção</span>
+                                    <span class="feature"><i class="fas fa-eye"></i> Percepção Visual</span>
+                                    <span class="feature"><i class="fas fa-font"></i> Vocabulário</span>
+                                </div>
+                                <a href="./exemplos/caca_palavras/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Clique e arraste -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/clique-arraste.png" alt="Clique e arraste">
+                                <div class="game-badge">Coordenação</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Clique e Arraste</h2>
+                                <p>Use o mouse para arrastar os objetos para o lugar certo! Um jogo divertido que vai
+                                    ajudar você a melhorar sua coordenação motora.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-hand-pointer"></i> Coordenação</span>
+                                    <span class="feature"><i class="fas fa-project-diagram"></i> Associação</span>
+                                    <span class="feature"><i class="fas fa-mouse-pointer"></i> Interatividade</span>
+                                </div>
+                                <a href="./exemplos/clicar_e_arrastar/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Jogo da memória -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/jogo-memoria.png" alt="Jogo da memória">
+                                <div class="game-badge">Memória</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Jogo da Memória</h2>
+                                <p>Encontre os pares de cartas iguais usando sua memória! Um jogo clássico e super
+                                    divertido para exercitar seu cérebro.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-memory"></i> Memória</span>
+                                    <span class="feature"><i class="fas fa-focus"></i> Concentração</span>
+                                    <span class="feature"><i class="fas fa-th"></i> Reconhecimento</span>
+                                </div>
+                                <a href="./exemplos/memoria/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Palavras cruzadas -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/palavras-cruzadas.png" alt="Palavras cruzadas">
+                                <div class="game-badge">Vocabulário</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Palavras Cruzadas</h2>
+                                <p>Complete a grade com palavras que se cruzam! Um desafio divertido para testar seu
+                                    conhecimento e expandir seu vocabulário.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-language"></i> Vocabulário</span>
+                                    <span class="feature"><i class="fas fa-puzzle-piece"></i> Lógica</span>
+                                    <span class="feature"><i class="fas fa-book"></i> Conhecimento</span>
+                                </div>
+                                <a href="./exemplos/cruzadinha/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Qual é a mensagem? -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/qual-mensagem.png" alt="Qual é a mensagem?">
+                                <div class="game-badge">Decodificação</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Qual é a Mensagem?</h2>
+                                <p>Decifre códigos secretos e descubra mensagens escondidas! Um jogo de detetive que vai
+                                    fazer você pensar como um verdadeiro espião.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-key"></i> Decodificação</span>
+                                    <span class="feature"><i class="fas fa-cogs"></i> Raciocínio</span>
+                                    <span class="feature"><i class="fas fa-comment-dots"></i> Interpretação</span>
+                                </div>
+                                <a href="./exemplos/qual_e_a_mensagem/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Labirinto - NOVO JOGO ADICIONADO -->
+                    <div class="carousel-slide">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/labirinto.png" alt="Labirinto">
+                                <div class="game-badge">Estratégia</div>
+                            </div>
+                            <div class="game-info">
+                                <h2>Labirinto</h2>
+                                <p>Encontre o caminho certo através do labirinto! Um desafio divertido que vai testar
+                                    sua capacidade de orientação e planejamento estratégico.</p>
+                                <div class="game-features">
+                                    <span class="feature"><i class="fas fa-map-signs"></i> Orientação</span>
+                                    <span class="feature"><i class="fas fa-chess"></i> Estratégia</span>
+                                    <span class="feature"><i class="fas fa-route"></i> Resolução de Problemas</span>
+                                </div>
+                                <a href="./exemplos/labirinto/index.html" class="btn-play" target="_blank">
+                                    <span class="btn-text">Jogar Agora</span>
+                                    <i class="fas fa-gamepad"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-indicators" id="carousel-indicators"></div>
+        </div>
+
+        <section class="about-section">
+            <div class="balloon-container">
+                <div class="balloon balloon-1"></div>
+                <div class="balloon balloon-2"></div>
+                <div class="balloon balloon-3"></div>
+            </div>
+            <h2>Sobre Nossos Jogos</h2>
+            <p>Estes jogos super divertidos foram criados para ajudar crianças a aprender brincando! Cada jogo foi feito
+                com muito carinho para desenvolver diferentes habilidades como memória, raciocínio, vocabulário e
+                coordenação.</p>
+            <p>Os jogos são perfeitos para crianças de todas as idades e podem ser usados na escola ou em casa.
+                Divirta-se enquanto aprende coisas novas!</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-wave"></div>
+            <p>&copy; 2025 DeDesign Games. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

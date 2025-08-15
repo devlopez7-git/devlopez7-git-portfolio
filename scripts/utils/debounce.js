@@ -1,0 +1,10 @@
+// Utility: Debounce para limitar frequência de eventos
+const debounce = (func, wait) => {
+    let timeout;
+    return (...args) => {
+        clearTimeout(timeout);
+        timeout = setTimeout(() => func.apply(this, args), wait);
+    };
+};
+
+export default debounce;
